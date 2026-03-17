@@ -1,0 +1,15 @@
+# Папки Visual Studio
+.vs/
+.idea/
+
+# Результаты компиляции
+bin/
+obj/
+Debug/
+Release/
+
+# Файлы пользовательских настроек VS
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
